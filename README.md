@@ -31,3 +31,25 @@ This is an unofficial, independent, non-commercial fan modification.
 It is not affiliated with, endorsed by, or sponsored by Electronic Arts.
 
 The original game and Redux installation are required and are not included.
+
+## Development Screenshots
+
+Preview of an earlier development build.
+Difficulty curves may differ from the current beta.
+
+| General | Racing |
+|---|---|
+| ![General](screenshots/general.png) | ![Racing](screenshots/races.png) |
+
+| Police | Time Trials |
+|---|---|
+| ![Police](screenshots/police.png) | ![Time Trials](screenshots/time-trials.png) |
+
+| Traffic | Advanced |
+|---|---|
+| ![Traffic](screenshots/traffic.png) | ![Advanced](screenshots/advanced.png) |
+
+| Profiles | Diagnostics |
+|---|---|
+| ![Profiles](screenshots/profiles.png) | ![Diagnostics](screenshots/diagnostics.png) |
+
