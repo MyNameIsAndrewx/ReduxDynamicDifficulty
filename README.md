@@ -53,3 +53,11 @@ Difficulty curves may differ from the current beta.
 |---|---|
 | ![Profiles](screenshots/profiles.png) | ![Diagnostics](screenshots/diagnostics.png) |
 
+
+## Documentation
+
+- [English User Guide](docs/USER_GUIDE_EN.txt)
+- [Guía de usuario en español](docs/USER_GUIDE_ES.txt)
+- [Compatibility Requirements](docs/COMPATIBILITY.txt)
+- [Changelog](CHANGELOG.txt)
+
