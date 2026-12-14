@@ -1,0 +1,38 @@
+﻿REDUX DYNAMIC DIFFICULTY
+Version 1.0.1 Beta Lite
+
+REQUIREMENTS
+- Windows
+- Compatible Need for Speed Most Wanted 2005 Redux
+- Compatible NFS AttribLoader
+- Python 3.14 (64-bit), with pip and Tkinter
+- Internet connection for dependency installation
+
+INSTALLATION
+1. Extract the complete ZIP.
+2. Close the game and RDD configurator.
+3. Run Install-Dependencies.bat.
+4. Run Install-RDD.bat.
+5. Select your compatible game folder.
+6. Click Install.
+7. Close the installer.
+8. Open Launch-RDD.bat.
+9. Select your game folder and configure RDD.
+
+UNINSTALLATION
+1. Close the game and configurator.
+2. Run Install-RDD.bat.
+3. Select your game folder.
+4. Click Uninstall.
+
+IMPORTANT
+This is experimental beta software.
+Back up your game and save files before installation.
+Compatibility with all Redux versions is not guaranteed.
+Keep the extracted RDD package for future use.
+
+SOURCE CODE
+https://github.com/MyNameIsAndrewx/ReduxDynamicDifficulty
+
+Unofficial fan modification.
+Not affiliated with Electronic Arts.
