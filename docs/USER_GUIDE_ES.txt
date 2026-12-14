@@ -1,0 +1,28 @@
+REDUX DYNAMIC DIFFICULTY — 1.0.1 Beta
+Mod no oficial para Need for Speed Most Wanted (2005) Redux.
+
+REQUISITOS
+Windows y una instalación funcional y compatible de Redux con AttribLoader.
+El instalador comprueba las versiones de speed.exe y AttribLoader por SHA256.
+No incluye el juego ni Redux. No requiere instalar Python, Qt o Attribulator.
+
+INSTALACIÓN
+1. Cierra el juego y el configurador. Respalda tu partida y archivos del juego.
+2. Si tienes otra versión de RDD, desinstálala con su instalador correspondiente.
+3. Ejecuta RDD_Setup_1.0.1_Beta.exe, selecciona la carpeta del juego y pulsa Install.
+4. Abre RDD_Runtime/RDD_Configurator.exe desde la carpeta del juego.
+5. Selecciona esa misma carpeta, escribe el nombre exacto de tu partida, activa RDD y desmarca Solo vista previa para aplicar cambios.
+6. Configura las dificultades y el puesto actual de la Blacklist en Policía. Pulsa Guardar e iniciar.
+
+DIFICULTAD
+Carreras, policía y contrarreloj tienen ajustes separados; el tráfico es independiente.
+Los gráficos indican multiplicadores solicitados o intensidad de referencia, no resultados garantizados de una carrera.
+Policía: Original retira el parche de RDD, no otros cambios de Redux. Fácil, Normal, Difícil, Pesadilla e Imposible interpolan hacia una referencia limitada del Redux antiguo. El 100% no equivale a reproducir todos los atributos del Redux antiguo.
+El parche policial afecta a toda la instalación y se carga al reiniciar. Usa la partida correspondiente. La progresión policial se intenta sincronizar tras cerrar normalmente el juego iniciado desde el configurador. No admite curvas policiales personalizadas.
+
+DESINSTALACIÓN
+Cierra juego y configurador. Ejecuta el mismo instalador, selecciona la misma carpeta y pulsa Uninstall. Conserva los archivos archivados y las copias de seguridad hasta verificar el resultado.
+
+ESTADO BETA
+Se verificaron instalación, guardado, hash del parche Pesadilla #9, desinstalación y restauración de archivos comparados. Una copia de Redux no arrancó (0xC0000005), incluso sin el ASI y parche de RDD activos. Compatibilidad con instalaciones limpias y progresión real entre puestos no verificadas. No es una versión estable certificada.
+No afiliado a EA ni a los autores de Redux.

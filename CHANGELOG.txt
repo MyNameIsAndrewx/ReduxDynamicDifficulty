@@ -1,0 +1,7 @@
+1.0.1 Beta
+- Progressive race and time-trial balancing; independent traffic settings.
+- Police balance v248: 75 precomputed profiles (five modes, 15 ranks), plus Original.
+- Bilingual standalone configurator v257 and integrity manifest.
+- Police profile state per game installation; between-session synchronization.
+- RC2 installer cleanup of empty runtime directories; backup and restore.
+- Beta label; no gameplay balance changes from validated development build.

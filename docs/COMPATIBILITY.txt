@@ -1,0 +1,6 @@
+Installer compatibility gates (from RC1 source, retained by RC2):
+speed.exe SHA256: 9B2ADB097A34350078629E2471A375B1A09B0942BFB15EEAD7CBEE5E47B8142E
+NFSAttribLoader_MostWanted.asi SHA256: 7D948B6D4F464BAD97B3C3C38AB6A4B5298AEDBE291AD19D99F1099D868F9A4F
+Matching hashes are necessary but not sufficient: other Redux files and mods can differ.
+Existing RDD police patches or installation records may block installation. Do not bypass these checks.
+Known test limitation: copied Redux crashed at speed.exe + 0x002E6D5F, exception 0xC0000005, also with RDD ASI and patch disabled. Root cause unknown.

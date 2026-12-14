@@ -1,0 +1,28 @@
+REDUX DYNAMIC DIFFICULTY — 1.0.1 Beta
+Unofficial mod for Need for Speed Most Wanted (2005) Redux.
+
+REQUIREMENTS
+Windows and a working, compatible Redux installation with AttribLoader.
+The installer checks speed.exe and AttribLoader SHA256 hashes.
+The game and Redux are not included. No separate Python, Qt or Attribulator installation is required.
+
+INSTALLATION
+1. Close the game and configurator. Back up your save and game files.
+2. Uninstall any previous RDD version with its matching installer.
+3. Run RDD_Setup_1.0.1_Beta.exe, select the game folder and click Install.
+4. Open RDD_Runtime/RDD_Configurator.exe inside the game folder.
+5. Select the same folder, enter your exact save profile name, enable RDD and disable preview-only mode to apply changes.
+6. Select difficulty settings and the current Blacklist rank under Police. Click Save and launch.
+
+DIFFICULTY
+Races, police and time trials have separate settings; traffic is independent.
+Charts show requested multipliers or reference intensity, not guaranteed gameplay outcomes.
+Police Original removes the RDD patch, not other Redux changes. Easy, Normal, Hard, Nightmare and Impossible interpolate toward a capped older Redux reference. 100% does not reproduce every old Redux attribute.
+The police patch affects the entire installation and loads on restart. Use the matching career. Police progression attempts to synchronize after a normal exit from a game launched through the configurator. Custom police curves are unsupported.
+
+UNINSTALLATION
+Close the game and configurator. Run the same installer, select the same folder and click Uninstall. Retain archived files and backups until you verify the result.
+
+BETA STATUS
+Installation, saving, Nightmare rank 9 patch hash, uninstallation and restoration of compared files were verified. A copied Redux installation failed to start (0xC0000005), even with the RDD ASI and patch disabled. Clean-install compatibility and actual rank-to-rank progression remain unverified. This is not a certified stable release.
+Not affiliated with EA or the Redux authors.
