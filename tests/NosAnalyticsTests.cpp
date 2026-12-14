@@ -1,0 +1,3 @@
+#include "NosAnalyticsRules.h"
+#include <cassert>
+int main(){rdd160::Counts c;assert(c.observe(0,0));assert(c.observe(0,1));assert(c.observe(1,1));assert(c.observe(1,0));assert(!c.observe(2,0));assert(!c.observe(0,255));assert(c.samples==4&&c.requested==2&&c.activations==1&&c.deactivations==1); rdd160::SampleCounts p; assert(p.observe(1,2,3,1)); assert(p.counts.activations==0); assert(p.observe(1,2,3,0)); assert(p.counts.deactivations==1); assert(p.observe(1,2,3,1)); assert(p.counts.activations==1); assert(p.observe(2,2,3,0)); assert(p.counts.deactivations==1); p.reset(); assert(p.observe(2,2,3,1)); assert(p.counts.activations==1); assert(!p.observe(2,2,3,2)); assert(p.counts.samples==5); }

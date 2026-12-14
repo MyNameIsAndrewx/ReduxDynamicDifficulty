@@ -1,0 +1,36 @@
+# Build outputs
+build/
+dist/
+*.exe
+*.dll
+*.asi
+*.obj
+*.lib
+*.pdb
+*.zip
+*.7z
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-*/
+
+# Local state
+active.json
+*.log
+.env
+.env.*
+*.user
+
+# Backups
+backups/
+Backup-*/
+*.bak
+
+# Game files
+GLOBAL/
+SOUND/
+CARS/
+TRACKS/
+MOVIES/

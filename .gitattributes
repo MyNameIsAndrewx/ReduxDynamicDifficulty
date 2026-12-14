@@ -1,0 +1,5 @@
+* text=auto
+*.nfsms -text
+profiles/** -text
+*.png binary
+*.webp binary

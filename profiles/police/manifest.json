@@ -1,0 +1,466 @@
+{
+    "version": 256,
+    "balance_version": 248,
+    "profiles": {
+        "Easy": {
+            "15": {
+                "file": "Easy/rank_15.nfsms",
+                "sha256": "ab9a9b3029240114e1a324327ee5d5fce06044dfd7ee9fcd77ad5d1a6f237d7b",
+                "commands": 40,
+                "intensity": 0.1
+            },
+            "14": {
+                "file": "Easy/rank_14.nfsms",
+                "sha256": "70811c59321fb923f30852c4b8e35b3805bb7a3dd1a9171e68834cb3b70ad2ab",
+                "commands": 40,
+                "intensity": 0.11
+            },
+            "13": {
+                "file": "Easy/rank_13.nfsms",
+                "sha256": "7f38a0e477b723b11edaacc337814c5fb70716bdab7f468e4071b233997f8cb4",
+                "commands": 40,
+                "intensity": 0.12
+            },
+            "12": {
+                "file": "Easy/rank_12.nfsms",
+                "sha256": "b1c39b54a8fc2d352ad64ee3a27e7e3827127e93f47d8e902817f6fa22e2cacf",
+                "commands": 41,
+                "intensity": 0.13
+            },
+            "11": {
+                "file": "Easy/rank_11.nfsms",
+                "sha256": "798844df608925aa2f18d0fe68a5d4533debddb117c042cc415cc3c5c817f8b3",
+                "commands": 41,
+                "intensity": 0.14
+            },
+            "10": {
+                "file": "Easy/rank_10.nfsms",
+                "sha256": "003e1a47b5d295cdd1f0f9d65e6611ea4627dd9a84a08b3305442be2c60cf25b",
+                "commands": 41,
+                "intensity": 0.15
+            },
+            "9": {
+                "file": "Easy/rank_09.nfsms",
+                "sha256": "2ef3fc4ca62ff3f036fbe0a47dcfa7f08e6c3ff410db0280363d9fcb48b6eb69",
+                "commands": 41,
+                "intensity": 0.16
+            },
+            "8": {
+                "file": "Easy/rank_08.nfsms",
+                "sha256": "2f054bd14d81849722922f1089bad7adc8f813654e30284f3634e59723dd6756",
+                "commands": 43,
+                "intensity": 0.17
+            },
+            "7": {
+                "file": "Easy/rank_07.nfsms",
+                "sha256": "9c9d9f1fa4adf6e25220520835eddf98c76fee1c90f0805fb93ed5fa04a82aa1",
+                "commands": 43,
+                "intensity": 0.18
+            },
+            "6": {
+                "file": "Easy/rank_06.nfsms",
+                "sha256": "76e65012b185955f6e6ed1d658bb594db4ed542004ac4279016142af3b035788",
+                "commands": 43,
+                "intensity": 0.19
+            },
+            "5": {
+                "file": "Easy/rank_05.nfsms",
+                "sha256": "62d2118fd243b8f9f5ef72f7ed22c1e66cfa01697be9a838ecbb4b6ad90fa54d",
+                "commands": 43,
+                "intensity": 0.2
+            },
+            "4": {
+                "file": "Easy/rank_04.nfsms",
+                "sha256": "0d8b77cdb23ca5511c98719be25a7032b92dde6bcd093aa480337077c9e616d9",
+                "commands": 43,
+                "intensity": 0.21
+            },
+            "3": {
+                "file": "Easy/rank_03.nfsms",
+                "sha256": "ffbafa03fc52db22fb87776b6cc45c8094f4ca2976a5fc0026a1afa9de8558b7",
+                "commands": 43,
+                "intensity": 0.22
+            },
+            "2": {
+                "file": "Easy/rank_02.nfsms",
+                "sha256": "c28803334334e8b272b642b320eccb3fc39bd2b9db17be2f72d6c08cbadc2b28",
+                "commands": 43,
+                "intensity": 0.235
+            },
+            "1": {
+                "file": "Easy/rank_01.nfsms",
+                "sha256": "810644f62ddf00f4660febb9969ccbb704a0e85b3c1798073545d771605d0114",
+                "commands": 46,
+                "intensity": 0.25
+            }
+        },
+        "Normal": {
+            "15": {
+                "file": "Normal/rank_15.nfsms",
+                "sha256": "62d2118fd243b8f9f5ef72f7ed22c1e66cfa01697be9a838ecbb4b6ad90fa54d",
+                "commands": 43,
+                "intensity": 0.2
+            },
+            "14": {
+                "file": "Normal/rank_14.nfsms",
+                "sha256": "146c5bb794b018979896b555643a38e5117e7e69e76b84d130309c5755a2470f",
+                "commands": 43,
+                "intensity": 0.216667
+            },
+            "13": {
+                "file": "Normal/rank_13.nfsms",
+                "sha256": "3c27dbcec8fbf42493d4459489545d78b863d2fcbbe190b7b46e124d991fc2db",
+                "commands": 43,
+                "intensity": 0.233333
+            },
+            "12": {
+                "file": "Normal/rank_12.nfsms",
+                "sha256": "810644f62ddf00f4660febb9969ccbb704a0e85b3c1798073545d771605d0114",
+                "commands": 46,
+                "intensity": 0.25
+            },
+            "11": {
+                "file": "Normal/rank_11.nfsms",
+                "sha256": "8997d0d859faefe6ed247dffe6823241570cea0b9c7067cdfda4b4a12f5897d2",
+                "commands": 47,
+                "intensity": 0.266667
+            },
+            "10": {
+                "file": "Normal/rank_10.nfsms",
+                "sha256": "2e491649efd48f6bee1d32b20547354c2d42a088afd7b7c723ba799cff5e6db7",
+                "commands": 47,
+                "intensity": 0.283333
+            },
+            "9": {
+                "file": "Normal/rank_09.nfsms",
+                "sha256": "e5e9e118cf9ee41fdef130af78e66dcf5f0f47ef7ead33c9bbaf31087898b458",
+                "commands": 47,
+                "intensity": 0.3
+            },
+            "8": {
+                "file": "Normal/rank_08.nfsms",
+                "sha256": "61b2e0406a57b6688723216163ac761e1361fcabecf3baa4310318cc77ef046c",
+                "commands": 47,
+                "intensity": 0.316667
+            },
+            "7": {
+                "file": "Normal/rank_07.nfsms",
+                "sha256": "42926dc4dc9fc1699ce478bc51c1fd7f76a401afc395f36274401bb9f26c6588",
+                "commands": 47,
+                "intensity": 0.333333
+            },
+            "6": {
+                "file": "Normal/rank_06.nfsms",
+                "sha256": "66e806c7c980de489aa0e9d6f4827424eabe27ecc3eaf5790de132271199e668",
+                "commands": 47,
+                "intensity": 0.35
+            },
+            "5": {
+                "file": "Normal/rank_05.nfsms",
+                "sha256": "916c70da88e212d4476fdc9efec0d9f62fa9ba1433635f257a22be673b309a18",
+                "commands": 47,
+                "intensity": 0.37
+            },
+            "4": {
+                "file": "Normal/rank_04.nfsms",
+                "sha256": "2bfdbaec697c73ff23c5367b23ebd31630811dd1ee8ead383352704e645b11cd",
+                "commands": 47,
+                "intensity": 0.39
+            },
+            "3": {
+                "file": "Normal/rank_03.nfsms",
+                "sha256": "a9fc3b9e25961018e1e758d5ee1af476e6ca9610956371c970d4e2eeb64d9460",
+                "commands": 47,
+                "intensity": 0.41
+            },
+            "2": {
+                "file": "Normal/rank_02.nfsms",
+                "sha256": "ed38a22e3bc9b72a12a7f58b53bee0b9d4e1c6e3dbb78b51eae30ad8d83a4756",
+                "commands": 47,
+                "intensity": 0.43
+            },
+            "1": {
+                "file": "Normal/rank_01.nfsms",
+                "sha256": "215374a62265cc4d9eabec5a4ece3ddb06e1fef8500dc151c92f84a814f98a9d",
+                "commands": 47,
+                "intensity": 0.45
+            }
+        },
+        "Hard": {
+            "15": {
+                "file": "Hard/rank_15.nfsms",
+                "sha256": "c468759a7da559982a75a89352e258a2d3f070572fdda9890f315267b9b85d74",
+                "commands": 47,
+                "intensity": 0.32
+            },
+            "14": {
+                "file": "Hard/rank_14.nfsms",
+                "sha256": "66e806c7c980de489aa0e9d6f4827424eabe27ecc3eaf5790de132271199e668",
+                "commands": 47,
+                "intensity": 0.35
+            },
+            "13": {
+                "file": "Hard/rank_13.nfsms",
+                "sha256": "2820e22a2f9e213d828462d287cda6f722b99db67999de38ea96c369f0b56278",
+                "commands": 47,
+                "intensity": 0.38
+            },
+            "12": {
+                "file": "Hard/rank_12.nfsms",
+                "sha256": "a9fc3b9e25961018e1e758d5ee1af476e6ca9610956371c970d4e2eeb64d9460",
+                "commands": 47,
+                "intensity": 0.41
+            },
+            "11": {
+                "file": "Hard/rank_11.nfsms",
+                "sha256": "89d91899a59658f8dc6a2ae20e341fd39a1ed5ec975385e4ec221c0e053274b1",
+                "commands": 47,
+                "intensity": 0.44
+            },
+            "10": {
+                "file": "Hard/rank_10.nfsms",
+                "sha256": "c8f5d4ff73dca19c1197da64bf5be701428013126b53c362a55ec77ccafa1938",
+                "commands": 47,
+                "intensity": 0.47
+            },
+            "9": {
+                "file": "Hard/rank_09.nfsms",
+                "sha256": "8313351285788cdf6a20d08da61989d0facf8cc39fd6c126a8f3f2c35436efbc",
+                "commands": 47,
+                "intensity": 0.5
+            },
+            "8": {
+                "file": "Hard/rank_08.nfsms",
+                "sha256": "db0e2cf6cbab8359d62b2821830b8f8d73c742fba65de251ee3f8bfb882a2ce9",
+                "commands": 47,
+                "intensity": 0.53
+            },
+            "7": {
+                "file": "Hard/rank_07.nfsms",
+                "sha256": "2d52ac3657e005494f89f07995827a748f53469e6766b1d55aa42bf19a597410",
+                "commands": 47,
+                "intensity": 0.56
+            },
+            "6": {
+                "file": "Hard/rank_06.nfsms",
+                "sha256": "3b92654f2308a0e35755f4ad17f10d5073b6f48762422021d36a4154c51bc7d0",
+                "commands": 47,
+                "intensity": 0.59
+            },
+            "5": {
+                "file": "Hard/rank_05.nfsms",
+                "sha256": "6584d693317604b2edb1214dbdb408c6d183a61ec8eb0e24603c988f61192db8",
+                "commands": 47,
+                "intensity": 0.62
+            },
+            "4": {
+                "file": "Hard/rank_04.nfsms",
+                "sha256": "f1b99eeee67ec9cc53af241121e5dddf29fcb3e9cc06541895ef8fc6321de1aa",
+                "commands": 47,
+                "intensity": 0.65
+            },
+            "3": {
+                "file": "Hard/rank_03.nfsms",
+                "sha256": "1775bab4b72a9937ef0bb8fc304bf87a204655f9474fe56ec17ae1c7f62e4ebe",
+                "commands": 47,
+                "intensity": 0.68
+            },
+            "2": {
+                "file": "Hard/rank_02.nfsms",
+                "sha256": "0b02b8ed14428a20e26491cab5823c9d4049b1603772d3b183bf04dde6ee049e",
+                "commands": 47,
+                "intensity": 0.715
+            },
+            "1": {
+                "file": "Hard/rank_01.nfsms",
+                "sha256": "b120867627fa3f79bbe53e83387e6bbee6f01323863b8db9ef6f652708e8f18f",
+                "commands": 47,
+                "intensity": 0.75
+            }
+        },
+        "Nightmare": {
+            "15": {
+                "file": "Nightmare/rank_15.nfsms",
+                "sha256": "8313351285788cdf6a20d08da61989d0facf8cc39fd6c126a8f3f2c35436efbc",
+                "commands": 47,
+                "intensity": 0.5
+            },
+            "14": {
+                "file": "Nightmare/rank_14.nfsms",
+                "sha256": "66ee0b3397f3c275458e79b78e56e325a3a8aec85958541037965ad70f33ab64",
+                "commands": 47,
+                "intensity": 0.533333
+            },
+            "13": {
+                "file": "Nightmare/rank_13.nfsms",
+                "sha256": "b3fdf4b81e78eadc65a55b90c208804d8677ee57c8b8eb55cfceca189e2e82b8",
+                "commands": 47,
+                "intensity": 0.566667
+            },
+            "12": {
+                "file": "Nightmare/rank_12.nfsms",
+                "sha256": "5633a2aa795ec416c547ac6d629919f6bfd8d17e042d4296ba9610b907b74431",
+                "commands": 47,
+                "intensity": 0.6
+            },
+            "11": {
+                "file": "Nightmare/rank_11.nfsms",
+                "sha256": "670785cdb35a8192198f895902dc7191e98c3596d7071a0f4b96983753f9a29d",
+                "commands": 47,
+                "intensity": 0.626667
+            },
+            "10": {
+                "file": "Nightmare/rank_10.nfsms",
+                "sha256": "e0078c309c8f90e1ac3b3a2f91188627cca14bd713a8fb1a7bb23905989a958f",
+                "commands": 47,
+                "intensity": 0.653333
+            },
+            "9": {
+                "file": "Nightmare/rank_09.nfsms",
+                "sha256": "1775bab4b72a9937ef0bb8fc304bf87a204655f9474fe56ec17ae1c7f62e4ebe",
+                "commands": 47,
+                "intensity": 0.68
+            },
+            "8": {
+                "file": "Nightmare/rank_08.nfsms",
+                "sha256": "808da66431629c4cadd68587cb8f0d4ba63a1ce9c865d677d4692998fe309b76",
+                "commands": 47,
+                "intensity": 0.706667
+            },
+            "7": {
+                "file": "Nightmare/rank_07.nfsms",
+                "sha256": "4cfdb489ebe57a7508d415d2f99c1aea533a4a594ce53a22e2d1ced2fdd632ce",
+                "commands": 47,
+                "intensity": 0.733333
+            },
+            "6": {
+                "file": "Nightmare/rank_06.nfsms",
+                "sha256": "3b04839c73983b7b9c4355b53ca2279e5935e4c3a6b04e761928fe246126bd7b",
+                "commands": 47,
+                "intensity": 0.76
+            },
+            "5": {
+                "file": "Nightmare/rank_05.nfsms",
+                "sha256": "6409be26cc6a7d2e57ea83338c35bd4b14d5a72d23ae450fbf67c3cce9b2b949",
+                "commands": 47,
+                "intensity": 0.79
+            },
+            "4": {
+                "file": "Nightmare/rank_04.nfsms",
+                "sha256": "90f85aa4ad47dc469b4cd6366d310bb629b266f86bbb70df9ea361b61345158d",
+                "commands": 47,
+                "intensity": 0.82
+            },
+            "3": {
+                "file": "Nightmare/rank_03.nfsms",
+                "sha256": "3e0fd67ecb64adf10e21afcff6861ce4d5aa275f448d96e5a12796393b4da449",
+                "commands": 47,
+                "intensity": 0.85
+            },
+            "2": {
+                "file": "Nightmare/rank_02.nfsms",
+                "sha256": "ac0ba0d924ac6af849235daaea3d94290d5a383113a630dd401307679d243ee7",
+                "commands": 47,
+                "intensity": 0.885
+            },
+            "1": {
+                "file": "Nightmare/rank_01.nfsms",
+                "sha256": "b525e7b460daa55be8f229aa1d3c5de59f682ae87fd5318b987aa00d95e8983d",
+                "commands": 47,
+                "intensity": 0.92
+            }
+        },
+        "Impossible": {
+            "15": {
+                "file": "Impossible/rank_15.nfsms",
+                "sha256": "f1b99eeee67ec9cc53af241121e5dddf29fcb3e9cc06541895ef8fc6321de1aa",
+                "commands": 47,
+                "intensity": 0.65
+            },
+            "14": {
+                "file": "Impossible/rank_14.nfsms",
+                "sha256": "d617c3ae4b27b95977897e31b875680c6ae95d55714064eb9551a14e98cd032d",
+                "commands": 47,
+                "intensity": 0.683333
+            },
+            "13": {
+                "file": "Impossible/rank_13.nfsms",
+                "sha256": "fec5fe4f72d620078f21e5f9071a530077ac399cdc1c653322e50be273dd4c3a",
+                "commands": 47,
+                "intensity": 0.716667
+            },
+            "12": {
+                "file": "Impossible/rank_12.nfsms",
+                "sha256": "b120867627fa3f79bbe53e83387e6bbee6f01323863b8db9ef6f652708e8f18f",
+                "commands": 47,
+                "intensity": 0.75
+            },
+            "11": {
+                "file": "Impossible/rank_11.nfsms",
+                "sha256": "a791b1f18b11aa6cc82aee9a47fcd7c75d8db4d3c0e8f6cc0e3f1b9ac3bf4100",
+                "commands": 47,
+                "intensity": 0.776667
+            },
+            "10": {
+                "file": "Impossible/rank_10.nfsms",
+                "sha256": "639fed901eb034fad89e0ba286e164017675d929c492988fa0cf832c6b1411a9",
+                "commands": 47,
+                "intensity": 0.803333
+            },
+            "9": {
+                "file": "Impossible/rank_09.nfsms",
+                "sha256": "80d99e838960aaf9a9070ed57bd240a47b717c4a02cfb917a3d1e771e0d26f37",
+                "commands": 47,
+                "intensity": 0.83
+            },
+            "8": {
+                "file": "Impossible/rank_08.nfsms",
+                "sha256": "1a5962d79b71adf79ff0edc80c7916f4712108381682d0c5d2635ed99a293a55",
+                "commands": 47,
+                "intensity": 0.853333
+            },
+            "7": {
+                "file": "Impossible/rank_07.nfsms",
+                "sha256": "a0c211ce675a23e19deccefba8a78ed45b6eebd8b3f76b9947e90be60c2648e0",
+                "commands": 47,
+                "intensity": 0.876667
+            },
+            "6": {
+                "file": "Impossible/rank_06.nfsms",
+                "sha256": "b249118f7ad5d3fa057fbfd9d2a64da50f7e8c8471a419da609326a2c0654be4",
+                "commands": 47,
+                "intensity": 0.9
+            },
+            "5": {
+                "file": "Impossible/rank_05.nfsms",
+                "sha256": "b525e7b460daa55be8f229aa1d3c5de59f682ae87fd5318b987aa00d95e8983d",
+                "commands": 47,
+                "intensity": 0.92
+            },
+            "4": {
+                "file": "Impossible/rank_04.nfsms",
+                "sha256": "a75632d224c491df2c3d04c297e7ad7c2538a6cda2a1c96f2347ecbf7f492a5d",
+                "commands": 47,
+                "intensity": 0.94
+            },
+            "3": {
+                "file": "Impossible/rank_03.nfsms",
+                "sha256": "40314d23ac86775f195302cce1ce118994474c086a15d945184b57cbabf7f7cc",
+                "commands": 47,
+                "intensity": 0.96
+            },
+            "2": {
+                "file": "Impossible/rank_02.nfsms",
+                "sha256": "ff0d7ee23f8f3d8e429267b99d35886fc76552333d228500b8f8838c82d6125f",
+                "commands": 47,
+                "intensity": 0.98
+            },
+            "1": {
+                "file": "Impossible/rank_01.nfsms",
+                "sha256": "7f223dd352fbc207bd6be01c731000d6dd23d8bdbd106d8c778dd37aa53948f9",
+                "commands": 47,
+                "intensity": 1.0
+            }
+        }
+    }
+}

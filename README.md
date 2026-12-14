@@ -61,3 +61,24 @@ Difficulty curves may differ from the current beta.
 - [Compatibility Requirements](docs/COMPATIBILITY.txt)
 - [Changelog](CHANGELOG.txt)
 
+
+## Open Source Development
+
+RDD welcomes community contributions, improvements
+and bug reports.
+
+- [Build instructions](BUILD.md)
+- [MIT License](LICENSE)
+- [Engine source code](src/engine/)
+- [Configurator source code](configurator/)
+- [Automated tests](tests/)
+- [Installer source code](installer/)
+
+### Build validation
+
+- 28 automated engine tests passed.
+- Independent x86 engine compilation verified.
+
+Binary distribution remains pending third-party
+licensing review.
+
